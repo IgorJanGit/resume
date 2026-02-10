@@ -1,7 +1,12 @@
-# Igor Janotti – Resume
+# Igor Janotti – Application
 
-This repository contains the LaTeX source and compiled PDF of my resume.
+https://careers.ibm.com/en_US/careers/JobDetail?jobId=87269&source=WEB_Search_NA)
 
-- 🔁 Updated as my experience grows
+https://careers.ibm.com/en_US/careers/JobDetail?jobId=54845&source=WEB_Search_NA
 
-Feel free to reach out via email or GitHub.
+https://careers.ibm.com/en_US/careers/JobDetail?jobId=72366&source=WEB_Search_NA
+
+https://careers.ibm.com/en_US/careers/JobDetail?jobId=80863&source=WEB_Search_NA
+
+https://jobs.gem.com/auger/am9icG9zdDrfZiRulaw-kmqp7V7TavpO?utm_source=GemJobBoardLink&utm_medium=c291cmNlOn_6Jt9NeR2Lx5muox1O82w
+
